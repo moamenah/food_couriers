@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:home/Core/utils/AppRoutes.dart';
 import 'package:home/Core/utils/app_assets.dart';
 import 'package:home/Core/utils/app_colors.dart';
 import 'package:home/Core/utils/app_styles.dart';
-import 'package:home/Core/widgets/custom_elevated_button.dart';
 import 'package:home/OnboardingModel/OnboardingModel.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 
@@ -15,7 +15,19 @@ class OnboardingScreen extends StatefulWidget{
 
 class _OnboardingScreenState extends State<OnboardingScreen> {
 
-
+void nextPage(){
+  if(currentPage<pages.length-1){
+    pageController.nextPage(
+        duration: Duration(milliseconds: 400),
+        curve:Curves.easeInOut);
+  }
+ else{
+   Navigator.pushNamed(context, AppRoutes.LoginScreen);
+  }
+}
+void skipOnboarding(){
+  Navigator.pushNamed(context, AppRoutes.LoginScreen);
+}
   final PageController pageController= PageController();
 int currentPage = 0;
 
@@ -97,15 +109,16 @@ backgroundColor: AppColors.background,
               width: width*0.6,
               child: ElevatedButton(
                   onPressed: () {
-
+                    nextPage();
                   },
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: AppColors.primary,
+                    backgroundColor: Theme.of(context).colorScheme.primary, // أضفنا اللون هنا عشان يظهر صح
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(12),
                     ),
                   ),
-                  child:Text("Next",style: AppStyles.button1,)
+                  child:Text("Next",
+                    style: AppStyles.button1,)
               ),
             ),
 
@@ -114,8 +127,7 @@ backgroundColor: AppColors.background,
              children: [
                 TextButton(
                   onPressed: () {
-                    pageController.nextPage(duration: Duration(milliseconds: 400), curve:Curves.easeInOut);
-                   // Go to next screen
+                    skipOnboarding();
                  },
                   child: Text(
                    "Skip",
@@ -141,9 +153,8 @@ backgroundColor: AppColors.background,
                  },
                ),
                IconButton(onPressed: () {
-if(currentPage<pages.length-1){
-  pageController.nextPage(duration:Duration(milliseconds: 400), curve:Curves.easeInOut);
-}
+nextPage();
+
                }, icon:Icon(Icons.arrow_forward,
 
                  color: AppColors.primary,)),
