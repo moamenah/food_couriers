@@ -22,11 +22,11 @@ void nextPage(){
         curve:Curves.easeInOut);
   }
  else{
-   Navigator.pushNamed(context, AppRoutes.LoginScreen);
+   Navigator.pushNamed(context, AppRoutes.SignUpScreen);
   }
 }
 void skipOnboarding(){
-  Navigator.pushNamed(context, AppRoutes.LoginScreen);
+  Navigator.pushNamed(context, AppRoutes.SignUpScreen);
 }
   final PageController pageController= PageController();
 int currentPage = 0;

@@ -15,5 +15,7 @@ class AppColors {
   static const Color lightPink = Color(0xFFFFD6E3);
   static const Color transparent = Colors.transparent;
   static const Color yellowColor = Color(0xfff0b501);
+  static const Color redColor = Color(0xffff5659);
+
 
 }

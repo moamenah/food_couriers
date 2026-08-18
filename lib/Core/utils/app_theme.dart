@@ -5,14 +5,11 @@ class AppTheme {
   // إعدادات الـ Light Theme الأساسية للتطبيق
   static ThemeData lightTheme = ThemeData(
     useMaterial3: true,
-    scaffoldBackgroundColor: AppColors.background, // لون الخلفية العامة للتطبيق من الكلاس بتاعك
+    scaffoldBackgroundColor: AppColors.background, // لون الخلفية العامة للتطبيق
 
     // نظام الألوان (Color Scheme) المربوط بألوانك
     colorScheme: ColorScheme.light(
       primary: AppColors.primary,
-      // surface: AppColors.yellowColor,
-      // onPrimary: AppColors.white,
-      // onSurface: AppColors.black,
     ),
 
     // إعدادات الخطوط والنصوص العامة
@@ -29,6 +26,46 @@ class AppTheme {
       bodyMedium: TextStyle(
         fontSize: 14,
         color: AppColors.darkGray,
+      ),
+    ),
+
+    // إعدادات الـ TextFormField الموحدة لكل التطبيق 🚀
+    inputDecorationTheme: InputDecorationTheme(
+      // لون الأيقونات (prefixIcon & suffixIcon) تلقائياً لو استخدمت IconData
+      prefixIconColor: AppColors.primary,
+      suffixIconColor: AppColors.primary,
+
+      // الحدود الافتراضية لحقل الإدخال
+      enabledBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(8),
+        borderSide: const BorderSide(
+          color: AppColors.darkGray, // أو أي لون حدود افتراضي تحبه
+        ),
+      ),
+
+      // الحدود عند التركيز على الحقل (Focus)
+      focusedBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(8),
+        borderSide: const BorderSide(
+          color: AppColors.primary,
+          width: 2,
+        ),
+      ),
+
+      // حدود الخطأ لو الـ Validator رجع رسالة خطأ
+      errorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(8),
+        borderSide: const BorderSide(
+          color: AppColors.redColor
+        ),
+      ),
+
+      focusedErrorBorder: OutlineInputBorder(
+        borderRadius: BorderRadius.circular(8),
+        borderSide: const BorderSide(
+          color: AppColors.redColor,
+          width: 2,
+        ),
       ),
     ),
 

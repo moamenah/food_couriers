@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:home/Core/utils/AppRoutes.dart';
 import 'package:home/Core/utils/app_theme.dart';
-import 'package:home/OnboardingModel/login_screen/login_screem.dart';
+import 'package:home/OnboardingModel/login_screen/SignUpScreen.dart';
 
 import 'onboarding_screen.dart';
 import 'splash_screen.dart';
@@ -20,7 +20,7 @@ debugShowCheckedModeBanner: false,
         routes:{
           AppRoutes.SplashScreen:(context)=>SplashScreen(),
           AppRoutes.OnboardingScreen:(context)=>OnboardingScreen(),
-          AppRoutes.LoginScreen:(context)=>LoginScreen(),
+          AppRoutes.SignUpScreen:(context)=>SignUpScreen(),
 
         }
 
