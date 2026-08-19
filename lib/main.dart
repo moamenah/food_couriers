@@ -3,6 +3,7 @@ import 'package:home/Core/utils/AppRoutes.dart';
 import 'package:home/Core/utils/app_theme.dart';
 import 'package:home/OnboardingModel/login_screen/SignUpScreen.dart';
 
+import 'OnboardingModel/login_screen/forget_password.dart';
 import 'onboarding_screen.dart';
 import 'splash_screen.dart';
 
@@ -21,6 +22,7 @@ debugShowCheckedModeBanner: false,
           AppRoutes.SplashScreen:(context)=>SplashScreen(),
           AppRoutes.OnboardingScreen:(context)=>OnboardingScreen(),
           AppRoutes.SignUpScreen:(context)=>SignUpScreen(),
+          AppRoutes.ForgetPassword:(context)=>ForgetPassword(),
 
         }
 

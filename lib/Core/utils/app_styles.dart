@@ -38,4 +38,25 @@ class AppStyles {
     fontWeight: FontWeight.w600,
     color: AppColors.white,
   );
+  static TextStyle tab1 = GoogleFonts.poppins(
+    fontSize: 16,
+    fontWeight: FontWeight.bold,
+    color: AppColors.primary,
+  );
+  static TextStyle tab2 = GoogleFonts.poppins(
+    fontSize: 16,
+    fontWeight: FontWeight.bold,
+    color: AppColors.black,
+  );
+
+
+  static TextStyle form1 = GoogleFonts.poppins(
+    fontSize: 14,
+    fontWeight: FontWeight.w600,
+    color: AppColors.black,
+  );
+
+
+
+
 }

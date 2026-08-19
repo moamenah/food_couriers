@@ -14,5 +14,7 @@ class AppAssets{
   //todo://
   static const String burger="assets/images/burger.png";
   static const String burger_2="assets/images/burger_2.png";
+  static const String google="assets/images/google.png";
+  static const String forget_password="assets/images/forget_password.png";
 
 }

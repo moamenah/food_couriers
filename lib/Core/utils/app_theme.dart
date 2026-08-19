@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:home/Core/utils/app_styles.dart';
 import 'app_colors.dart'; // استبدل المسار ده بمسار ملف الـ AppColors عندك
 
 class AppTheme {
@@ -25,14 +26,22 @@ class AppTheme {
       ),
       bodyMedium: TextStyle(
         fontSize: 14,
-        color: AppColors.darkGray,
+        fontWeight: FontWeight.bold,
+        color: AppColors.black,
       ),
+      displaySmall:TextStyle(
+        fontSize: 12,
+        fontWeight: FontWeight.w500,
+        color: AppColors.redColor,
+      )
+
     ),
 
     // إعدادات الـ TextFormField الموحدة لكل التطبيق 🚀
     inputDecorationTheme: InputDecorationTheme(
+      labelStyle: AppStyles.form1,
       // لون الأيقونات (prefixIcon & suffixIcon) تلقائياً لو استخدمت IconData
-      prefixIconColor: AppColors.primary,
+      prefixIconColor: AppColors.redColor,
       suffixIconColor: AppColors.primary,
 
       // الحدود الافتراضية لحقل الإدخال
@@ -47,7 +56,7 @@ class AppTheme {
       focusedBorder: OutlineInputBorder(
         borderRadius: BorderRadius.circular(8),
         borderSide: const BorderSide(
-          color: AppColors.primary,
+          color: AppColors.darkGray,
           width: 2,
         ),
       ),
